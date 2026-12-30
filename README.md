@@ -21,6 +21,21 @@ Computer Science Student | Full-Stack Developer | AI Enthusiast
 
 ---
 
+## 💼 Professional Experience
+
+### Backend & AI Engineering Intern | Appout ITS
+
+**Duration:** 1 Month  
+**Status:** Completed
+
+- Studied the fundamentals of Artificial Intelligence.
+- Explored how AI models process information and generate responses.
+- Learned how to design and develop AI-powered chatbots.
+- Gained knowledge of backend development and AI engineering.
+- Earned a Certificate of Completion.
+
+---
+
 ## 🛠️ Languages & Technologies
 
 <p align="center">
@@ -67,3 +82,4 @@ Computer Science Student | Full-Stack Developer | AI Enthusiast
 </p>
 
 <h3 align="center">Code. Learn. Build. Repeat. 🚀</h3>
+
