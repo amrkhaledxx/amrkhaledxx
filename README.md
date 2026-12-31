@@ -1,85 +1,49 @@
-﻿<h1 align="center">Hi there, I'm Amr Khaled 👋</h1>
+# Amr Khaled
 
-<h3 align="center">
-Computer Science Student | Full-Stack Developer | AI Enthusiast
-</h3>
+**Computer science student · Python backend development · Applied AI**
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Full-Stack+Developer;Computer+Science+Student;AI+Enthusiast;Building+Real-World+Projects" />
-</p>
+I'm looking for a software engineering internship where I can work on backend systems. My projects connect an Arabic storefront, a Windows voice assistant, and a dashboard that tells me when either one stops responding.
 
----
+[ServicePulse](https://github.com/amrkhaledxx/ServicePulse) · [TechStore](https://github.com/amrkhaledxx/TechStore) · [Nexus AI integration](https://github.com/amrkhaledxx/ServicePulse/tree/main/integrations)
 
-## 👨‍💻 About Me
+## Selected projects
 
-- 🎓 Computer Science Student
-- 💻 Full-Stack Developer
-- 🤖 Passionate about Artificial Intelligence
-- 🚀 Building real-world software applications
-- 🌱 Continuously learning new technologies
-- 🎯 Interested in Software Engineering and Backend Development
+### ServicePulse · Real-time monitoring
 
----
+I built a bilingual dashboard that checks two HTTP services and a desktop app every 10 seconds. When I stopped DemoAPI, seven checks failed in a row. The monitor opened one incident, showed that TechStore was still responding, and closed the incident on the first successful check.
 
-## 💼 Professional Experience
+**Python · FastAPI · PostgreSQL · Redis · WebSockets · Docker Compose**
 
-### Backend & AI Engineering Intern | Appout ITS
+[How it works](https://github.com/amrkhaledxx/ServicePulse#how-it-works) · [Recovery test](https://github.com/amrkhaledxx/ServicePulse/blob/main/tests/test_monitoring.py) · [25 automated tests](https://github.com/amrkhaledxx/ServicePulse/tree/main/tests)
 
-**Duration:** 1 Month  
-**Status:** Completed
+### TechStore · Arabic e-commerce application
 
-- Studied the fundamentals of Artificial Intelligence.
-- Explored how AI models process information and generate responses.
-- Learned how to design and develop AI-powered chatbots.
-- Gained knowledge of backend development and AI engineering.
-- Earned a Certificate of Completion.
+What happens if a customer retries checkout? I used a request ID so the server returns the original receipt without creating a second order. A PostgreSQL transaction checks stock, records item prices, updates inventory, and clears the cart.
 
----
+**FastAPI · SQLAlchemy · PostgreSQL · JavaScript**
 
-## 🛠️ Languages & Technologies
+[Storefront and admin features](https://github.com/amrkhaledxx/TechStore) · [Checkout code](https://github.com/amrkhaledxx/TechStore/blob/main/backend/orders.py)
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,html,css,js,php,mysql,sqlite,fastapi,git,github,vscode&perline=6" />
-</p>
+### Nexus AI · Windows voice assistant
 
----
+I built a desktop assistant with local speech recognition and language-model inference. A Qt timer writes a timestamp every three seconds so ServicePulse can detect a stalled interface without reading conversations.
 
-## 🚀 Featured Projects
+**Python · PySide6 · faster-whisper · Ollama**
 
-| Project | Description |
-|---------|-------------|
-| TechStore | E-commerce application |
-| JARVIS | AI-powered desktop assistant |
-| Service Monitoring System | Service availability monitoring |
-| Car Rental System | Full-stack car rental platform |
-| Image Transformation | Image processing application |
-| Email Client | Network programming application |
+[Heartbeat code](https://github.com/amrkhaledxx/ServicePulse/blob/main/integrations/nexus_heartbeat.py) · [Integration tests](https://github.com/amrkhaledxx/ServicePulse/blob/main/tests/test_nexus.py)
 
----
+## Training
 
-## 📊 GitHub Statistics
+**Appout ITS · AI Engineering Trainee · 2026**
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=amrkhaledxx&show_icons=true&theme=tokyonight&hide_border=true" />
-</p>
+I completed a one-month training program on AI fundamentals, backend development, and chatbot design and earned a certificate of completion.
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=amrkhaledxx&theme=tokyonight&hide_border=true" />
-</p>
+<details>
+<summary>Earlier projects</summary>
 
----
+- **JARVIS** — A voice assistant prototype with a FastAPI backend and desktop commands.
+- **Car Rental System** — A PHP and MySQL app for reservations, fleet management, and payments.
+- **Image Transformation** — A Python tool for scaling, rotating, reflecting, and shearing images.
+- **Email Client** — A Python application for composing and sending email over SMTP.
 
-## 📈 Contribution Activity
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=amrkhaledxx&theme=tokyo-night&hide_border=true" />
-</p>
-
----
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=amrkhaledxx&color=blue&style=for-the-badge&label=PROFILE+VIEWS" />
-</p>
-
-<h3 align="center">Code. Learn. Build. Repeat. 🚀</h3>
-
+</details>
